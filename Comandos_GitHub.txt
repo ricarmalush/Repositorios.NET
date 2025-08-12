@@ -1,0 +1,20 @@
+# 1. Navega a tu proyecto
+# cd /ruta/a/tu/proyecto
+
+# 2. Inicializa el repositorio local
+git init
+
+# 3. Agrega todos los archivos
+git add .
+
+# 4. Confirma los cambios
+git commit -m "first commit"
+
+# 5. Renombra la rama principal
+git branch -M main
+
+# 6. Conecta con el repositorio remoto
+git remote add origin https://github.com/tu-usuario/tu-repositorio.git
+
+# 7. Sube los cambios
+git push -u origin main

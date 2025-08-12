@@ -1,0 +1,21 @@
+1- Limpiar la cache de los nuget
+	dotnet nuget locals all --clear
+
+2- Desinstalar la version anterior .net e instalar la versíon actual
+
+	dotnet tool uninstall --global dotnet-ef
+	dotnet tool install --global dotnet-ef --version 9.0.0
+
+3-Crear la migración
+
+	dotnet ef migrations add [InitialMigration]
+
+4- Actualizar la migración
+
+	dotnet ef migrations add InitialMigration -p WebApiCredentials.Infrastructure -s WebApiCredentials
+	dotnet ef database update -p WebApiCredentials.Infrastructure -s WebApiCredentials
+
+        dotnet ef migrations add InitialMigration `-p WebApiScheduleControl.Infrastructure `-s WebApiScheduleControl.API
+	dotnet ef database update `-p WebApiScheduleControl.Infrastructure `-s WebApiScheduleControl.API
+
+

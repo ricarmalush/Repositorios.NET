@@ -1,0 +1,7 @@
+﻿namespace WebApiCredentials.Application.UnitTests
+{
+    public static class GetToken
+    {
+        public const string Token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyaWQiOiIyIiwiZG5pIjoiWTA4MDk5MzNXIiwiZW1haWwiOiJyaWNhcm1hbHVzaEBnbWFpbC5jb20iLCJmYW1pbHlfbmFtZSI6InJydWl6IiwianRpIjoiZDIyNzAyNTMtOWJhMS00MmI1LThlMzctNGEwNjYyY2E0NjJiIiwiaWF0IjoiNTExMzA0OTctMWY5NC00MjQwLWFhYTUtNzQyOGViZWNjMzBiIiwibmJmIjoxNzE1ODcwMzc3LCJleHAiOjE3MTU4OTkxNzcsImlzcyI6Imh0dHBzOi8vc2lydGVjaC5jb20ucGUvIiwiYXVkIjoiaHR0cHM6Ly9zaXJ0ZWNoLmNvbS5wZS8ifQ.coLo5jZ5DjZqZMbAZzyAmAZ3V6j9zUjjBM7e_QZ3g0Q";
+    }
+}

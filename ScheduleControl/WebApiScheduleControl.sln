@@ -1,0 +1,66 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34202.233
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WebApiScheduleControl.API", "WebApiScheduleControl.API\WebApiScheduleControl.API.csproj", "{23FC4893-C458-4A98-B281-B336B7D2AD7E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WebApiScheduleControl.Application", "WebApiScheduleControl.Application\WebApiScheduleControl.Application.csproj", "{1B600A33-9E25-4183-9DFD-CC3CC5803C2D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WebApiScheduleControl.Application.UnitTests", "WebApiScheduleControl.Application.UnitTests\WebApiScheduleControl.Application.UnitTests.csproj", "{CAF62F81-ED9C-4F75-B641-0F932F15B3AB}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WebApiScheduleControl.CrossCutting", "WebApiScheduleControl.CrossCutting\WebApiScheduleControl.CrossCutting.csproj", "{42CC4E1C-D3CD-47D7-9B56-25C146F1BA22}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WebApiScheduleControl.Domain", "WebApiScheduleControl.Domain\WebApiScheduleControl.Domain.csproj", "{417B6DD4-47C9-4B35-9243-E8EB99F13186}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WebApiScheduleControl.Infrastructure", "WebApiScheduleControl.Infrastructure\WebApiScheduleControl.Infrastructure.csproj", "{DDBF4D6E-7977-437F-9B6B-266CA5AD48DC}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WebApiScheduleControl.Utilities", "WebApiScheduleControl.Utilities\WebApiScheduleControl.Utilities.csproj", "{0AE1AD8B-394D-4041-93AC-117384844D25}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{A593A0D4-D1BE-4B2A-A78D-002FDFC52EB3}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{23FC4893-C458-4A98-B281-B336B7D2AD7E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23FC4893-C458-4A98-B281-B336B7D2AD7E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23FC4893-C458-4A98-B281-B336B7D2AD7E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23FC4893-C458-4A98-B281-B336B7D2AD7E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B600A33-9E25-4183-9DFD-CC3CC5803C2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B600A33-9E25-4183-9DFD-CC3CC5803C2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B600A33-9E25-4183-9DFD-CC3CC5803C2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B600A33-9E25-4183-9DFD-CC3CC5803C2D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CAF62F81-ED9C-4F75-B641-0F932F15B3AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CAF62F81-ED9C-4F75-B641-0F932F15B3AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CAF62F81-ED9C-4F75-B641-0F932F15B3AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CAF62F81-ED9C-4F75-B641-0F932F15B3AB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{42CC4E1C-D3CD-47D7-9B56-25C146F1BA22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{42CC4E1C-D3CD-47D7-9B56-25C146F1BA22}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{42CC4E1C-D3CD-47D7-9B56-25C146F1BA22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{42CC4E1C-D3CD-47D7-9B56-25C146F1BA22}.Release|Any CPU.Build.0 = Release|Any CPU
+		{417B6DD4-47C9-4B35-9243-E8EB99F13186}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{417B6DD4-47C9-4B35-9243-E8EB99F13186}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{417B6DD4-47C9-4B35-9243-E8EB99F13186}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{417B6DD4-47C9-4B35-9243-E8EB99F13186}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DDBF4D6E-7977-437F-9B6B-266CA5AD48DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DDBF4D6E-7977-437F-9B6B-266CA5AD48DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DDBF4D6E-7977-437F-9B6B-266CA5AD48DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DDBF4D6E-7977-437F-9B6B-266CA5AD48DC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0AE1AD8B-394D-4041-93AC-117384844D25}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0AE1AD8B-394D-4041-93AC-117384844D25}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0AE1AD8B-394D-4041-93AC-117384844D25}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0AE1AD8B-394D-4041-93AC-117384844D25}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1C4A6E56-ABCA-448E-A42F-0B795BD9F3FE}
+	EndGlobalSection
+EndGlobal

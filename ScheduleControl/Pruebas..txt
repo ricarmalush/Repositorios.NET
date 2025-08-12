@@ -1,0 +1,15 @@
+{
+  "userId": 1,
+  "startDate": "2024-01-01T11:53:33.985Z",
+  "endDate": "2024-01-05T11:53:33.985Z",
+  "state": 1,
+  "status": "Aprobado"
+}
+
+{
+  "userId": 1,
+  "startDate": "2024-08-01T11:53:33.985Z",
+  "endDate": "2024-08-05T11:53:33.985Z",
+  "state": 1,
+  "status": "Rechazada"
+}

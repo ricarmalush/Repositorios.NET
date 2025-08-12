@@ -1,0 +1,16 @@
+# Archivos de Visual Studio
+.vs/
+
+# Binarios y objetos del proyecto
+[Dd]ebug/
+[Rr]elease/
+*.obj
+*.exe
+*.dll
+
+# Paquetes NuGet
+<<<<<<< HEAD
+packages/
+=======
+packages/
+>>>>>>> b9f3396 (Se Migra a NET9)
